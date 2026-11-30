@@ -43,7 +43,7 @@ for f, (route, soup) in zip(files, pages.items()):
             if target is None and path.endswith('.html'): target = pages.get(path[:-5])
             if target is None:
                 if not (ROOT/path.lstrip('/')).exists(): issues.append(f'broken {attr}: {href}')
-            elif u.fragment and not target.find(id=unquote(u.fragment)):
+            elif u.fragment and '=' not in u.fragment and not target.find(id=unquote(u.fragment)):  # key=value hashes are app state (calculator), not element ids
                 issues.append(f'missing fragment: {href}')
     invisible = sorted(set(f'U+{ord(ch):04X}' for ch in raw if unicodedata.category(ch)=='Cf'))
     hits = sorted(set(m.group(0) for m in markers.finditer(raw)))

@@ -1,45 +1,72 @@
 {
-  "checked_at": "2026-09-24",
-  "scope": "Selected Blue Raspberry tub and pouch options; storefront displayed dollar amounts, some rounded; not checkout totals or an exhaustive catalog audit",
+  "checked_at": "2026-11-30",
+  "scope": "Create creatine gummies as shown on trycreate.co product page, product data (.js/.json) and products.json catalog, read in a real browser session on 2026-11-30 (Cyber Monday). Displayed dollar amounts, not checkout totals. The affiliate landing page was not opened.",
   "source_urls": [
-    "https://trycreate.co/products/creatine-monohydrate-gummies?variant=54066904826228",
-    "https://trycreate.co/products/creatine-monohydrate-gummies?variant=54066907578740"
+    "https://trycreate.co/products/creatine-monohydrate-gummies",
+    "https://trycreate.co/products/creatine-monohydrate-gummies.js",
+    "https://trycreate.co/products.json?limit=250",
+    "https://trycreate.co/policies/refund-policy",
+    "https://trycreate.co/policies/shipping-policy"
   ],
   "creatine_g_per_gummy": 1.5,
   "labeled_serving_gummies": 3,
+  "creatine_g_per_serving": 4.5,
+  "buybox_formats": ["pouch"],
+  "tub_buybox_visible": false,
+  "flavors": ["Sour Grape", "Sour Cherry", "Sour Peach", "Blue Raspberry", "Orange", "Sour Green Apple", "Watermelon", "Variety"],
   "options": [
+    {
+      "format": "pouch",
+      "months": 1,
+      "servings": 30,
+      "one_time_display": 72.5,
+      "subscription_display": 58,
+      "price_type": "regular",
+      "cost_per_gram_one_time": 0.54,
+      "cost_per_gram_subscription": 0.43
+    },
+    {
+      "format": "pouch",
+      "months": 3,
+      "servings": 90,
+      "list_price_display": 218,
+      "subscription_display": null,
+      "subscription_note": "regular (non-sale) subscription price not shown on 2026-11-30 because the sale was applied"
+    },
     {
       "format": "tub",
       "months": 1,
       "servings": 30,
       "one_time_display": 60,
       "subscription_display": 48,
-      "rounded": false
-    },
-    {
-      "format": "tub",
-      "months": 3,
-      "servings": 90,
-      "one_time_display": 167,
-      "subscription_display": 133,
-      "rounded": true
-    },
-    {
-      "format": "pouch",
-      "months": 1,
-      "servings": 30,
-      "one_time_display": 73,
-      "subscription_display": 58,
-      "rounded": true
-    },
-    {
-      "format": "pouch",
-      "months": 3,
-      "servings": 90,
-      "one_time_display": 201,
-      "subscription_display": 161,
-      "rounded": true
+      "price_type": "catalog only",
+      "selectable_on_product_page": false
     }
   ],
+  "pouch_bundles_listed": [
+    {"name": "Duo", "months": 2, "servings": 60, "price": 139.92, "list_price": 145},
+    {"name": "Starter / Trio", "months": 3, "servings": 90, "price": 193.45, "list_price": 217.5},
+    {"name": "Starter 2 / Ultimate Sour", "months": 4, "servings": 120, "price": 254.28},
+    {"name": "High Five", "months": 5, "servings": 150, "price": 315.68, "list_price": 362.5},
+    {"name": "Ultimate Starter", "months": 6, "servings": 180, "price": 379}
+  ],
+  "tub_bundles_available": false,
+  "cyber_monday_2026": {
+    "checked_at": "2026-11-30",
+    "offer": "30% off sitewide; free mystery gift (stated $27 value) on orders of $79 or more",
+    "end_time": "unknown; sale terms set by Create and may end without notice",
+    "pouch_prices": [
+      {"months": 1, "servings": 30, "list": 73, "autoship": 41, "one_time": 51, "bonus_gummies": 0},
+      {"months": 2, "servings": 60, "list": 145, "autoship": 78, "one_time": 97, "bonus_gummies": 15},
+      {"months": 3, "servings": 90, "list": 218, "autoship": 113, "one_time": 141, "bonus_gummies": 15}
+    ]
+  },
+  "shipping": {
+    "one_time_free_threshold": 100,
+    "subscription": "Product page: 'First order ships FREE'. Whether renewals ship free is unclear (theme text says all subscriptions ship free).",
+    "processing": "1 business day to process, 5-7 business days to arrive"
+  },
+  "returns": "Gummies not returnable, even unopened. Damaged, incorrect or unsatisfactory orders: contact within 30 days; refund, partial refund, replacement or store credit at Create's discretion. Product page still shows a '30-Day Money Back Guarantee' badge.",
+  "hsa_fsa": "Product page shows a Truemed widget: 'HSA/FSA eligible - Save an average of 30%'. Conditions not verified.",
   "extra_affiliate_stacking": "unverified"
 }
