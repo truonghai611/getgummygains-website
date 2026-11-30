@@ -251,7 +251,7 @@
       sessionStorage.setItem('gg_attribution_v2', JSON.stringify({ context: sourceContext, updatedAt: now }));
     } catch (e) {}
 
-    var moneyPages = ['/best-creatine-gummies-2026', '/create-creatine-gummies-review', '/creatine-gummies-lab-tested', '/best-creatine-gummies-for-women', '/creatine-gummies-vs-powder', '/creatine-dose-calculator', '/nsf-certified-creatine-gummies', '/cheapest-way-to-buy-create-creatine', '/maya'];
+    var moneyPages = ['/best-creatine-gummies-2026', '/create-creatine-gummies-review', '/creatine-gummies-lab-tested', '/creatine-gummies-vs-powder', '/creatine-dose-calculator', '/nsf-certified-creatine-gummies', '/cheapest-way-to-buy-create-creatine', '/maya'];
     if (moneyPages.indexOf(location.pathname.replace(/\/$/, '')) !== -1) {
       gtag('event', 'view_money_page', Object.assign({
         page_path: location.pathname,
