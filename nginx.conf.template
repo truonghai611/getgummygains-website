@@ -79,6 +79,12 @@ server {
     location = /best-tasting-creatine-gummies { return 301 /create-creatine-gummies-review$is_args$args; }
     location = /bounce-nutrition-creatine-gummies-review { return 301 /best-creatine-gummies-2026$is_args$args; }
 
+    # Consolidated December 1, 2026 (AFF-14 phase 1) - low-signal pages merged into core pages.
+    location = /creatine-gummies-and-alcohol { return 301 /creatine-gummies-side-effects$is_args$args; }
+    location = /creatine-gummies-for-older-adults { return 301 /creatine-gummies-side-effects$is_args$args; }
+    location = /creatine-gummies-for-weight-loss { return 301 /creatine-gummies-side-effects$is_args$args; }
+    location = /creatine-gummies-hair-loss { return 301 /creatine-gummies-side-effects$is_args$args; }
+
     # Filenames are not hashed, so avoid year-long immutable caching.
     location ~* \.(?:css|js|mjs)$ {
         add_header Cache-Control "public, max-age=604800";
