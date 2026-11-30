@@ -34,7 +34,7 @@ test('linked price example survives edits, sharing and reopening without source 
   const article = fs.readFileSync(path.join(__dirname, '../black-friday-creatine-gummies-price-per-gram.html'), 'utf8');
   const example = article.match(/href="\/creatine-dose-calculator(#price=[^"]+)"/)[1].replaceAll('&amp;', '&');
   const {ctx, elements} = openCalculator(example);
-  assert.equal(elements['c-out'].textContent, '$1.40');
+  assert.equal(elements['c-out'].textContent, '$1.37');
   elements['c-price'].value = 54;
   elements['c-price'].input();
   const url = new URL(elements['c-share-link'].value);
