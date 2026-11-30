@@ -56,14 +56,14 @@ server {
     location = /creatine-electrolytes-vs-separate { return 301 /creatine-with-electrolytes$is_args$args; }
     location = /creatine-stick-packs-review { return 301 /creatine-gummies-vs-stick-packs$is_args$args; }
     location = /best-creatine-gummies-for-men { return 301 /best-creatine-gummies-2026$is_args$args; }
-    # Search queries use this shorter path. The published page is best-creatine-gummies-for-women.
-    location = /creatine-gummies-for-women { return 301 /best-creatine-gummies-for-women$is_args$args; }
-    location = /creatine-gummies-for-women/ { return 301 /best-creatine-gummies-for-women$is_args$args; }
+    # Search queries use this shorter path. The women's guide now lives at best-creatine-gummies-2026#women.
+    location = /creatine-gummies-for-women { return 301 /best-creatine-gummies-2026$is_args$args; }
+    location = /creatine-gummies-for-women/ { return 301 /best-creatine-gummies-2026$is_args$args; }
 
     # Consolidated October 19, 2026 - thin overlapping pages merged into stronger guides.
     location = /is-creatine-gluten-free { return 301 /gluten-free-creatine-gummies$is_args$args; }
-    location = /creatine-gummies-for-powerlifting-and-strength-training { return 301 /best-creatine-gummies-for-muscle-growth$is_args$args; }
-    location = /creatine-gummies-for-muscle-recovery { return 301 /best-creatine-gummies-for-muscle-growth$is_args$args; }
+    location = /creatine-gummies-for-powerlifting-and-strength-training { return 301 /best-creatine-gummies-2026$is_args$args; }
+    location = /creatine-gummies-for-muscle-recovery { return 301 /best-creatine-gummies-2026$is_args$args; }
     location = /create-creatine-discount-code { return 301 /cheapest-way-to-buy-create-creatine$is_args$args; }
     location = /do-creatine-gummy-bundles-save-money { return 301 /cheapest-way-to-buy-create-creatine$is_args$args; }
     location = /state-of-creatine-gummies-2026 { return 301 /creatine-gummies-lab-tested$is_args$args; }
@@ -80,6 +80,10 @@ server {
     location = /bounce-nutrition-creatine-gummies-review { return 301 /best-creatine-gummies-2026$is_args$args; }
 
     # Consolidated December 1, 2026 (AFF-14 phase 1) - low-signal pages merged into core pages.
+    location = /best-creatine-gummies-for-women { return 301 /best-creatine-gummies-2026$is_args$args; }
+    location = /creatine-gummies-for-menopause { return 301 /best-creatine-gummies-2026$is_args$args; }
+    location = /best-creatine-gummies-for-muscle-growth { return 301 /best-creatine-gummies-2026$is_args$args; }
+    location = /swoly-creatine-gummies-review { return 301 /best-creatine-gummies-2026$is_args$args; }
     location = /arnold-schwarzenegger-creatine-gummies { return 301 /creatine-gummies-lab-tested$is_args$args; }
     location = /creatine-to-creatinine { return 301 /creatine-gummies-lab-tested$is_args$args; }
     location = /creatine-gummies-drug-test { return 301 /nsf-certified-creatine-gummies$is_args$args; }
