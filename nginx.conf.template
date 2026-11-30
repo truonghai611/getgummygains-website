@@ -80,6 +80,8 @@ server {
     location = /bounce-nutrition-creatine-gummies-review { return 301 /best-creatine-gummies-2026$is_args$args; }
 
     # Consolidated December 1, 2026 (AFF-14 phase 1) - low-signal pages merged into core pages.
+    location = /arnold-schwarzenegger-creatine-gummies { return 301 /creatine-gummies-lab-tested$is_args$args; }
+    location = /creatine-to-creatinine { return 301 /creatine-gummies-lab-tested$is_args$args; }
     location = /creatine-gummies-drug-test { return 301 /nsf-certified-creatine-gummies$is_args$args; }
     location = /creatine-gummies-for-brain-health { return 301 /how-long-do-creatine-gummies-take-to-work$is_args$args; }
     location = /do-creatine-gummies-work { return 301 /how-long-do-creatine-gummies-take-to-work$is_args$args; }
