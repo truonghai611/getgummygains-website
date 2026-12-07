@@ -135,6 +135,7 @@ Links on those pages that had no `q` before (checkout buttons, and some source o
 | `creatine-gummies-for-runners-and-endurance-athletes` | `creatine-gummies-for-runners-and-endurance-athletes-sticky` |  | `creatine-gummies-for-runners-and-endurance-athletes-cta-1` |
 | `creatine-gummies-for-weight-loss` | `creatine-gummies-for-weight-loss-sticky` |  | `creatine-gummies-for-weight-loss-cta-1` |
 | `creatine-gummies-fsa-hsa-eligible` | `creatine-gummies-fsa-hsa-eligible-inline` |  | `creatine-gummies-fsa-hsa-eligible-cta-1` |
+| `creatine-gummies-fsa-hsa-eligible` | `creatine-gummies-fsa-hsa-eligible-source` |  |  |
 | `creatine-gummies-lab-tested` | `creatine-gummies-lab-tested-source` |  |  |
 | `creatine-gummies-lab-tested` | `creatine-gummies-lab-tested-inline` | `X6x5Vzeg` | `creatine-gummies-lab-tested-cta-1` |
 | `creatine-gummies-lab-tested` | `creatine-gummies-lab-tested-sticky` |  | `creatine-gummies-lab-tested-cta-2` |

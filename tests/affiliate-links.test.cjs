@@ -45,7 +45,7 @@ test('every Create affiliate link uses a page-slot sub-id', () => {
       assert.match(tag, /\btarget="_blank"/);
     }
   }
-  assert.equal(count, 138);
+  assert.equal(count, 139);
 });
 
 test('Create purchase links and sticky banners do not promise a fixed discount', () => {
