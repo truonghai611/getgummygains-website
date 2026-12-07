@@ -16,6 +16,8 @@ Every Create link on this site is:
 | `checkout` | “Before you leave to buy” checkout check |
 | `source` | Citation or source sentence that is not a button |
 | `shortanswer` | "Short answer: which gummies passed?" box near the top (4 pages). Buttons also carry `data-placement="<slug>-top"` (Create); GA4 sends it as `placement`. Amazon affiliate links were dropped on 2026-12-07: there are no Amazon affiliate links, and Amazon links do not fire `affiliate_outbound_click`. |
+| `aftertable` | Button right after the main results/ranking table. On `creatine-gummies-lab-tested` it sits in the "What we'd buy" box (added 2026-12-07). |
+| `capsule` | Button inside the "Key facts" answer capsule (`#answer-capsule`). |
 
 `data-link-id` is the same string as `q`. GA4 `affiliate_outbound_click` sends that string as `q` and as `link_id`. `link_url` stays the path only (`https://trycreate.co/15-9KD`), so other query parameters are not copied onto the event. Incoming UTMs on getgummygains.com are not added to the Create URL.
 
