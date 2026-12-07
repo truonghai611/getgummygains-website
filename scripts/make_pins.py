@@ -59,7 +59,7 @@ PINS = [
     ('create-creatine-gummies-review', 'labs', 'HONEST REVIEW', 'Create creatine gummies review: tests, lawsuits & cost',
      ['4.5 g label per serving', '3 public lab rounds', 'Dated prices'], 'create-sour-cherry-tub-960.webp'),
     ('is-create-legit', 'labs', 'IS IT LEGIT?', 'Is Create creatine legit? Lab tests, NSF & lawsuits',
-     ['Some flavors NSF Certified for Sport', 'Lab results are mixed', 'Two lawsuits allege underdosing'], 'create-watermelon-tub-front.jpg'),
+     ['Some flavors NSF Certified for Sport', 'Lab results are mixed', 'Both lawsuits voluntarily dismissed'], 'create-watermelon-tub-front.jpg'),
     ('creatine-gummies-for-beginners', 'guide', 'BEGINNER GUIDE', 'Creatine gummies for beginners: start here',
      ['What creatine does', 'The 3-5 g dose that matters', '2 common mistakes'], 'create-starter-bundle-960.webp'),
     ('creatine-gummies-while-fasting', 'women', 'INTERMITTENT FASTING', 'Do creatine gummies break a fast?',
