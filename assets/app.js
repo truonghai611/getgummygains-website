@@ -321,8 +321,7 @@
       var createAffiliate = /^(www\.)?trycreate\.co$/.test(destination.hostname) && destination.pathname === '/15-9KD';
       var bulkAffiliate = /(^|\.)bulksupplements\.com$/.test(destination.hostname) &&
         /(^|\s)sponsored(\s|$)/.test(a.getAttribute('rel') || '');
-      var amazonAffiliate = /(^|\.)amazon\.com$/.test(destination.hostname) && destination.searchParams.get('tag') === 'getgummygai0c-20';
-      if (!createAffiliate && !bulkAffiliate && !amazonAffiliate) { return; }
+      if (!createAffiliate && !bulkAffiliate) { return; }
       var position = 'inline';
       if (a.closest('.sticky')) { position = 'sticky'; }
       else if (a.closest('.pick')) { position = 'product_card'; }
