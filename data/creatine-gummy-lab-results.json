@@ -5,7 +5,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "last_verified": "2026-09-15",
   "rounds": 3,
-  "products": 28,
+  "products": 27,
   "nsf_registry_snapshot": {
     "checked_on": "2026-09-15",
     "source": "https://www.nsfsport.com/certified-products/search-results.php",
@@ -26,14 +26,14 @@
       "round": "Round 1",
       "lab": "NOW Foods (HPLC)",
       "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
+      "label_claim": "1000 mg per gummy",
+      "measured": "1165 mg per gummy",
       "creatinine_flagged": "no",
       "result": "Pass",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Met label claim"
+      "notes": "Met label claim; per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Bod creatine gummies",
@@ -41,14 +41,14 @@
       "round": "Round 1",
       "lab": "NOW Foods (HPLC)",
       "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
+      "label_claim": "1000 mg per gummy",
+      "measured": "1184 mg per gummy",
       "creatinine_flagged": "no",
       "result": "Pass",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Met label claim"
+      "notes": "Met label claim; per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Effective Nutra creatine gummies",
@@ -56,14 +56,14 @@
       "round": "Round 1",
       "lab": "NOW Foods (HPLC)",
       "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
+      "label_claim": "1000 mg per gummy",
+      "measured": "1256 mg per gummy",
       "creatinine_flagged": "no",
       "result": "Pass",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Met label claim"
+      "notes": "Met label claim; per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Iron Labs Nutrition creatine gummies",
@@ -71,14 +71,14 @@
       "round": "Round 1",
       "lab": "NOW Foods (HPLC)",
       "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
+      "label_claim": "1200 mg per gummy",
+      "measured": "1365 mg per gummy",
       "creatinine_flagged": "no",
       "result": "Pass",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Met label claim"
+      "notes": "Met label claim; per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Peach Perfect creatine gummies",
@@ -86,14 +86,14 @@
       "round": "Round 1",
       "lab": "NOW Foods (HPLC)",
       "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
+      "label_claim": "1000 mg per gummy",
+      "measured": "1120 mg per gummy",
       "creatinine_flagged": "no",
       "result": "Pass",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Met label claim"
+      "notes": "Met label claim; per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Zhou creatine gummies",
@@ -101,14 +101,14 @@
       "round": "Round 1",
       "lab": "NOW Foods (HPLC)",
       "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
+      "label_claim": "1667 mg per gummy",
+      "measured": "2038 mg per gummy",
       "creatinine_flagged": "no",
       "result": "Pass",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Met label claim"
+      "notes": "Met label claim; per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Astro Labs creatine gummies",
@@ -116,14 +116,14 @@
       "round": "Round 1",
       "lab": "NOW Foods (HPLC)",
       "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
+      "label_claim": "1250 mg per gummy",
+      "measured": "0 mg per gummy",
       "creatinine_flagged": "no",
       "result": "Fail",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Did not meet label claim"
+      "notes": "Did not meet label claim; small creatinine level detected (4.4 mg per gummy); per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Beast Bites creatine gummies",
@@ -131,14 +131,14 @@
       "round": "Round 1",
       "lab": "NOW Foods (HPLC)",
       "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
+      "label_claim": "1000 mg per gummy",
+      "measured": "8.7 mg per gummy",
       "creatinine_flagged": "yes",
       "result": "Fail",
       "nsf_certified_for_sport_gummy_listings": "13",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Large creatinine levels detected"
+      "notes": "Large creatinine levels detected (25.1 mg per gummy); per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Con-Cret creatine gummies",
@@ -146,14 +146,14 @@
       "round": "Round 1",
       "lab": "NOW Foods (HPLC)",
       "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
+      "label_claim": "250 mg per gummy",
+      "measured": "28.3 mg per gummy",
       "creatinine_flagged": "yes",
       "result": "Fail",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Large creatinine levels detected"
+      "notes": "Large creatinine levels detected (63.8 mg per gummy); per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Create creatine gummies",
@@ -161,14 +161,14 @@
       "round": "Round 1",
       "lab": "NOW Foods (HPLC)",
       "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
+      "label_claim": "1500 mg per gummy",
+      "measured": "1278 mg per gummy",
       "creatinine_flagged": "yes",
       "result": "Fail",
       "nsf_certified_for_sport_gummy_listings": "15",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Large creatinine levels detected; passed two later rounds"
+      "notes": "Large creatinine levels detected (37.8 mg per gummy); passed two later rounds; per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Greabby creatine gummies",
@@ -176,14 +176,14 @@
       "round": "Round 1",
       "lab": "NOW Foods (HPLC)",
       "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
+      "label_claim": "1250 mg per gummy",
+      "measured": "0 mg per gummy",
       "creatinine_flagged": "no",
       "result": "Fail",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Did not meet label claim"
+      "notes": "Did not meet label claim; small creatinine level detected (2.3 mg per gummy); per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Njord creatine gummies",
@@ -191,29 +191,14 @@
       "round": "Round 1",
       "lab": "NOW Foods (HPLC)",
       "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
+      "label_claim": "1250 mg per gummy",
+      "measured": "0 mg per gummy",
       "creatinine_flagged": "no",
       "result": "Fail",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Did not meet label claim"
-    },
-    {
-      "product": "Seventh failing brand (name not published)",
-      "brand": "Not published",
-      "round": "Round 1",
-      "lab": "NOW Foods (HPLC)",
-      "test_date": "2024",
-      "label_claim": "",
-      "measured": "",
-      "creatinine_flagged": "no",
-      "result": "Fail",
-      "nsf_certified_for_sport_gummy_listings": "",
-      "nsf_checked_on": "",
-      "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "NOW reported 13 brands tested and 7 failing; press coverage names only six of the failing brands"
+      "notes": "Did not meet label claim; small creatinine level detected (3.8 mg per gummy); per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Force Factor creatine gummies",
@@ -483,5 +468,12 @@
       "photo": "https://getgummygains.com/assets/product/create-watermelon-supplement-facts.jpg"
     }
   ],
-  "row_note": "29 rows: 28 gummy product tests (16 Fail, 12 Pass) plus one Round 2 row summarizing the five powders tested alongside (Pass)."
+  "row_note": "28 rows: 27 gummy product tests (15 Fail, 12 Pass) plus one Round 2 row summarizing the five powders tested alongside (Pass).",
+  "corrections": [
+    {
+      "date": "2026-12-10",
+      "note": "Removed an unsourced Round 1 row ('Seventh failing brand'). NOW's results table lists 12 products, 6 below label. Total changed from 16 of 28 to 15 of 27. Added NOW's per-gummy figures.",
+      "source": "https://wholefoodsmagazine.com/articles/16736-now-testing-identifies-creatine-gummies-failings"
+    }
+  ]
 }

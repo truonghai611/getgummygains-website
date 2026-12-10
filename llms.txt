@@ -13,13 +13,13 @@ Henry Nguyen is the independent reviewer named on the about page. His photograph
 - [Best creatine gummies 2026](https://getgummygains.com/best-creatine-gummies-2026): current pick is Create (4.5 g per 3 gummies; SuppCo 2025: 4.59 g vs 4.5 g label; NSF Certified for Sport listings; missed NOW Foods' 2024 round). Force Factor is the runner-up with its own passing test and costs less per gram. Plain powder is the cheapest per gram.
 - [Create creatine gummies review](https://getgummygains.com/create-creatine-gummies-review): all three public rounds (NOW Foods 2024 below label; SuppCo 2025 4.59 g vs 4.5 g; Eurofins July 2025 within range), the two underdosing lawsuits (both voluntarily dismissed, no merits ruling; dockets checked 2026-12-07), label photo, dose math, founder's log.
 - [Is Create legit?](https://getgummygains.com/is-create-legit): real U.S. company, some flavors NSF Certified for Sport, mixed lab record. Two lawsuits alleged underdosing (Connolly v. Create Wellness, S.D.N.Y.; Macartney v. Create Wellness, N.D. Cal.). Both were voluntarily dismissed by the plaintiffs in 2026 (Connolly with prejudice, so-ordered 2026-09-24; Macartney terminated 2026-05-27), with no ruling on the merits (dockets checked 2026-12-07). A voluntary dismissal is not a court finding about the test result.
-- [Which creatine gummies passed lab tests](https://getgummygains.com/creatine-gummies-lab-tested): 16 of 28 gummy product tests missed their label claim; every powder tested passed.
+- [Which creatine gummies passed lab tests](https://getgummygains.com/creatine-gummies-lab-tested): 15 of 27 gummy product tests missed their label claim; every powder tested passed.
 - [Where to buy Create creatine gummies](https://getgummygains.com/where-to-buy-create-creatine-gummies): GNC, Walmart.com and Amazon (sold by Create Wellness), and trycreate.co; the Target listing was removed by 2026-12-06. Retail 90-count about $50 on 2026-10-19; Create direct: 30-pack pouch $72.50 one-time or $58 subscription at regular price (checked 2026-11-30; the 90-gummy tub was no longer selectable on Create's page).
 
 ## Cite the lab dataset
 
 - [Lab test tracker](https://getgummygains.com/creatine-gummies-lab-tested): Human-readable table, round notes, and the suggested citation. DOI: 10.5281/zenodo.24452623
-- [Lab results JSON](https://getgummygains.com/data/creatine-gummy-lab-results.json): 29 rows: 28 gummy product tests (16 Fail, 12 Pass) plus one powder summary row. Last verified 2026-09-15. CC BY 4.0.
+- [Lab results JSON](https://getgummygains.com/data/creatine-gummy-lab-results.json): 28 rows: 27 gummy product tests (15 Fail, 12 Pass) plus one powder summary row. Last verified 2026-09-15, corrected 2026-12-10. CC BY 4.0.
 - [Lab results CSV](https://getgummygains.com/data/creatine-gummy-lab-results.csv): Same rows as the JSON.
 
 Rounds:
@@ -38,7 +38,7 @@ Rounds:
 
 - [Force Factor](https://getgummygains.com/force-factor-creatine-gummies-review): SuppCo measured 6.3 g against a 5 g label.
 - [Beast Bites](https://getgummygains.com/create-vs-beast-bites#beast-bites-review): NOW Foods miss with creatinine; later NSF listings.
-- [Bear Balanced](https://getgummygains.com/create-vs-bear-balanced#bear-balanced-review): 3.5 g, sugar-free, NOW Foods pass without a published gram count.
+- [Bear Balanced](https://getgummygains.com/create-vs-bear-balanced#bear-balanced-review): 3.5 g, sugar-free, NOW Foods 2024 pass (1,165 mg measured vs 1,000 mg label per gummy).
 - [Lemme](https://getgummygains.com/lemme-creatine-gummies-review): 5 g, 4 g sugar, about $2 a serving, NSF listing, no row in the three rounds.
 - [Legion](https://getgummygains.com/legion-creatine-gummies-review): 5 g, about $0.27 per labeled gram, product-level NSF Sport listing not confirmed.
 - [Bloom](https://getgummygains.com/bloom-nutrition-creatine-gummies-review): 5 g, labeled sugar-free, named certification not found.
