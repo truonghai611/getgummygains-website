@@ -22,7 +22,7 @@ Every publicly reported independent laboratory test of creatine gummy products i
 label claim, measured creatine, pass or fail against the label, creatinine findings, and an
 NSF Certified for Sport registry cross-check.
 
-- **Rows:** 29 (28 gummy product tests: 12 Pass, 16 Fail, plus one pooled row for the five powders tested in Round 2)
+- **Rows:** 28 (27 gummy product tests: 12 Pass, 15 Fail, plus one pooled row for the five powders tested in Round 2)
 - **Sources:** NOW Foods HPLC round (2024), SuppCo ISO 17025 round (2025), James Smith / Eurofins round (July 2025). Every row carries its `source_url`.
 - **Maintained by:** GummyGains (Henry Nguyen). Live table and methodology: https://getgummygains.com/creatine-gummies-lab-tested
 - **DOI:** [10.5281/zenodo.24452623](https://doi.org/10.5281/zenodo.24452623)
@@ -34,7 +34,7 @@ NSF Certified for Sport registry cross-check.
 |---|---|
 | product, brand | product as named in the lab's report |
 | round, lab, test_date | which public test round, which lab, when |
-| label_claim, measured | grams of creatine per serving on the label and as measured, when the lab published them |
+| label_claim, measured | creatine per serving (per gummy for Round 1) on the label and as measured, when the lab published it |
 | creatinine_flagged | whether the lab reported elevated creatinine (a creatine breakdown product) |
 | result | Pass / Fail against the label claim, as reported by the lab |
 | nsf_certified_for_sport_gummy_listings, nsf_checked_on | NSF Certified for Sport gummy listings for the brand on the check date |
@@ -43,8 +43,12 @@ NSF Certified for Sport registry cross-check.
 
 ## Limits
 
-A result applies to the lot that was tested. NOW Foods reported seven failing brands but published
-names for six, so one row is "Not published". Formulations change; check the live tracker for newer rounds.
+A result applies to the lot that was tested. Formulations change; check the live tracker for newer rounds.
+
+## Corrections
+
+2026-12-10: removed an unsourced Round 1 row ("Seventh failing brand"). NOW's results table lists 12 products,
+6 below label, so the total changed from 16 of 28 to 15 of 27. Added NOW's per-gummy figures.
 
 ## Citation
 

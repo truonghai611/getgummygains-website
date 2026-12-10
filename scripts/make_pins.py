@@ -28,7 +28,7 @@ BOARDS = {
 
 # slug, board, kicker, headline, bullets (template B), product image (template A)
 PINS = [
-    ('creatine-gummies-lab-tested', 'labs', 'LAB TEST TRACKER', '28 lab tests. 16 creatine gummies missed their label.',
+    ('creatine-gummies-lab-tested', 'labs', 'LAB TEST TRACKER', '27 lab tests. 15 creatine gummies missed their label.',
      ['3 independent labs', 'Label claim vs measured', 'Free CSV of every result'], 'create-variety-gummy-pouch-960.webp'),
     ('best-creatine-gummies-2026', 'guide', '2026 COMPARISON', 'Best creatine gummies: labels, lab tests & cost compared',
      ['Published test results', 'Certification checked', 'Real cost per serving'], 'create-sour-trio-bundle-960.webp'),

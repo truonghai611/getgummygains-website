@@ -19,7 +19,7 @@ TRACKER = SITE + "/creatine-gummies-lab-tested#tracker"
 CHECKED = "November 23, 2026"
 
 rows = [r for r in csv.DictReader(open(ROOT / "data/creatine-gummy-lab-results.csv", encoding="utf-8"))
-        if r["brand"] not in ("Various", "Not published")]
+        if r["brand"] != "Various"]
 brands = OrderedDict()
 for r in rows:
     brands.setdefault(r["brand"], []).append(r)
