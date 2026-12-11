@@ -19,6 +19,7 @@ Every Create link on this site is:
 | `aftertable` | Button right after the main results/ranking table. On `creatine-gummies-lab-tested` it sits in the "What we'd buy" box (added 2026-12-07). |
 | `capsule` | Button inside the "Key facts" answer capsule (`#answer-capsule`). |
 | `compare` | Button in the "Comparing with Create?" box near the top of a rival-brand review (`#vs-create`, `data-cta-position="compare"`). Added 2026-12-07 on `force-factor-creatine-gummies-review`, `lemme-creatine-gummies-review`, `bloom-nutrition-creatine-gummies-review` and `omni-creatine-gummies-review`. On the first three it replaced the `-hero` button of the older "vs Create, at a glance" box, so compare `<slug>-hero` rows before 2026-12-07 with `<slug>-compare` rows after. |
+| `media` | "See Create" block (`#see-create`, `data-cta-position="media"`): official Create clip, eight flavor pouches and one button. Added 2026-12-11 on `index`, `create-creatine-gummies-review`, `is-create-legit`, `best-creatine-gummies-2026`, `cheapest-way-to-buy-create-creatine` and `where-to-buy-create-creatine-gummies`. |
 
 `data-link-id` is the same string as `q`. GA4 `affiliate_outbound_click` sends that string as `q` and as `link_id`. `link_url` stays the path only (`https://trycreate.co/15-9KD`), so other query parameters are not copied onto the event. Incoming UTMs on getgummygains.com are not added to the Create URL.
 
