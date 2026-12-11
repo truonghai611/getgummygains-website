@@ -94,6 +94,13 @@ server {
     location = /creatine-gummies-for-weight-loss { return 301 /creatine-gummies-side-effects$is_args$args; }
     location = /creatine-gummies-hair-loss { return 301 /creatine-gummies-side-effects$is_args$args; }
 
+    # Consolidated December 11, 2026 (AFF-14 wave 2) - expired sale pages and Create-vs pages merged.
+    location = /create-creatine-black-friday { return 301 /cheapest-way-to-buy-create-creatine$is_args$args; }
+    location = /black-friday-creatine-gummies-price-per-gram { return 301 /cheapest-way-to-buy-create-creatine$is_args$args; }
+    location = /create-vs-lemme { return 301 /lemme-creatine-gummies-review$is_args$args; }
+    location = /create-vs-bloom { return 301 /bloom-nutrition-creatine-gummies-review$is_args$args; }
+    location = /create-vs-force-factor { return 301 /force-factor-creatine-gummies-review$is_args$args; }
+
     # Filenames are not hashed, so avoid year-long immutable caching.
     location ~* \.(?:css|js|mjs)$ {
         add_header Cache-Control "public, max-age=604800";
