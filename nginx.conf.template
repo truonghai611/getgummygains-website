@@ -71,11 +71,11 @@ server {
 
     # Consolidated October 26, 2026 - weak overlapping pages merged into stronger pages.
     location = /bear-balanced-creatine-gummies-review { return 301 /create-vs-bear-balanced$is_args$args; }
-    location = /beast-bites-creatine-gummies-review { return 301 /create-vs-beast-bites$is_args$args; }
+    location = /beast-bites-creatine-gummies-review { return 301 /best-creatine-gummies-2026$is_args$args; }
     location = /creatine-impurities-dcd-dht { return 301 /creatine-gummies-lab-tested$is_args$args; }
     location = /creatine-for-travel { return 301 /creatine-gummies-vs-stick-packs$is_args$args; }
     location = /creatine-gummies-return-policy { return 301 /cheapest-way-to-buy-create-creatine$is_args$args; }
-    location = /are-creatine-gummies-worth-it { return 301 /how-much-should-creatine-gummies-cost$is_args$args; }
+    location = /are-creatine-gummies-worth-it { return 301 /cheapest-way-to-buy-create-creatine$is_args$args; }
     location = /best-tasting-creatine-gummies { return 301 /create-creatine-gummies-review$is_args$args; }
     location = /bounce-nutrition-creatine-gummies-review { return 301 /best-creatine-gummies-2026$is_args$args; }
 
@@ -100,6 +100,18 @@ server {
     location = /create-vs-lemme { return 301 /lemme-creatine-gummies-review$is_args$args; }
     location = /create-vs-bloom { return 301 /bloom-nutrition-creatine-gummies-review$is_args$args; }
     location = /create-vs-force-factor { return 301 /force-factor-creatine-gummies-review$is_args$args; }
+
+    # Consolidated December 11, 2026 (AFF-14 wave 3) - answers moved into the target pages.
+    location = /legion-creatine-gummies-review { return 301 /best-creatine-gummies-2026$is_args$args; }
+    location = /wild-gainz-creatine-gummies-review { return 301 /best-creatine-gummies-2026$is_args$args; }
+    location = /momentous-creatine-chews-review { return 301 /best-creatine-gummies-2026$is_args$args; }
+    location = /create-vs-beast-bites { return 301 /best-creatine-gummies-2026$is_args$args; }
+    location = /vegan-creatine-gummies { return 301 /sugar-free-creatine-gummies$is_args$args; }
+    location = /creatine-gummies-while-fasting { return 301 /sugar-free-creatine-gummies$is_args$args; }
+    location = /creatine-gummies-vs-capsules { return 301 /creatine-gummies-vs-powder$is_args$args; }
+    location = /how-much-should-creatine-gummies-cost { return 301 /cheapest-way-to-buy-create-creatine$is_args$args; }
+    location = /creatine-gummies-recall-and-safety-check { return 301 /is-create-legit$is_args$args; }
+    location = /omni-creatine-cancel-subscription { return 301 /omni-creatine-gummies-review$is_args$args; }
 
     # Filenames are not hashed, so avoid year-long immutable caching.
     location ~* \.(?:css|js|mjs)$ {
