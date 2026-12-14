@@ -208,5 +208,11 @@ Links on those pages that had no `q` before (checkout buttons, and some source o
 
 New page with one Create button (`compare` slot, `#vs-create`) and no sticky bar.
 
+| Page | New `q` | Previous `q` | Previous `data-link-id` |
+| --- | --- | --- | --- |
+| `can-you-bring-creatine-gummies-on-a-plane` | `can-you-bring-creatine-gummies-on-a-plane-inline` |  |  |
+
+New travel guide with one Create button (`inline` slot, `#travel-packs`, single-serve packs box) and no sticky bar. Create's single-serve page is cited as plain text, not a link.
+
 ## Bundle link (16 Nov 2026)
 `https://trycreate.co/15-9KD?q=create-bundles` is a Superfiliate redirect link (portal "Create new", destination https://trycreate.co/products/create-bundles; verified it lands on the bundle page with attribution params). One shared q; separate pages tell apart by `data-link-id` = `<page-slug>-bundle` and GA4 `placement` = `<page-slug>-top-bundle`. Used on lab-tested, create-creatine-gummies-review, create-vs-bear-balanced, do-creatine-gummies-expire (short-answer box) and best-creatine-gummies-2026 (key facts).
