@@ -18,7 +18,7 @@ Henry Nguyen is the independent reviewer named on the about page. His photograph
 
 ## Cite the lab dataset
 
-- [Lab test tracker](https://getgummygains.com/creatine-gummies-lab-tested): Human-readable table, round notes, and the suggested citation. DOI: 10.5281/zenodo.24452623
+- [Lab test tracker](https://getgummygains.com/creatine-gummies-lab-tested): Human-readable table, round notes, and the suggested citation. DOI: 10.5281/zenodo.24452622
 - [Lab results JSON](https://getgummygains.com/data/creatine-gummy-lab-results.json): 28 rows: 27 gummy product tests (15 Fail, 12 Pass) plus one powder summary row. Last verified 2026-09-15, corrected 2026-12-10. CC BY 4.0.
 - [Lab results CSV](https://getgummygains.com/data/creatine-gummy-lab-results.csv): Same rows as the JSON.
 
