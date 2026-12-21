@@ -1,0 +1,24 @@
+name: Check nginx config
+
+# Railway builds the container from nginx.conf.template; a syntax error there takes the site down.
+# This runs the existing redirect test against a real nginx binary before anything merges.
+on:
+  pull_request:
+    paths:
+      - "nginx.conf.template"
+      - "tests/redirects.py"
+      - ".github/workflows/nginx-config.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  redirects:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install nginx
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq nginx
+      - name: Redirect and syntax test
+        run: sudo python3 tests/redirects.py /usr/sbin/nginx

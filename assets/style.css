@@ -337,3 +337,8 @@ transition:border-color .15s,background .15s,color .15s}
 .cmedia-flavors{list-style:none;padding:0;margin:12px 0 16px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .cmedia-flavors li{text-align:center;font-size:12px;line-height:1.25;color:var(--muted)}
 .cmedia-flavors img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:4px}
+/* 2026-12-21: readable disclosure and price notes on the dark hero (audit 21/12, FTC visibility) */
+.hero .mut,.hero .btn-note,.hero .aff-note{color:#D5DBEA}
+.hero .aff-note a,.hero .btn-note a{color:#9FD3FF;text-decoration:underline}
+.hero .call .mut,.hero .call .btn-note,.hero .call .aff-note{color:var(--muted)}
+.hero .call .aff-note a,.hero .call .btn-note a{color:#1D4ED8}
