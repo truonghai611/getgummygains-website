@@ -216,3 +216,10 @@ New travel guide with one Create button (`inline` slot, `#travel-packs`, single-
 
 ## Bundle link (16 Nov 2026)
 `https://trycreate.co/15-9KD?q=create-bundles` is a Superfiliate redirect link (portal "Create new", destination https://trycreate.co/products/create-bundles; verified it lands on the bundle page with attribution params). One shared q; separate pages tell apart by `data-link-id` = `<page-slug>-bundle` and GA4 `placement` = `<page-slug>-top-bundle`. Used on lab-tested, create-creatine-gummies-review, create-vs-bear-balanced, do-creatine-gummies-expire (short-answer box) and best-creatine-gummies-2026 (key facts).
+
+## Placement changes on 2026-12-21 (audit fixes, AFF-24)
+
+- `compare` on `force-factor-`, `lemme-`, `bloom-nutrition-` and `omni-creatine-gummies-review`: the `#vs-create` box moved from the top of the page to just before the Questions section. The top of each page now has a plain, unpaid link to the reviewed brand. Expect fewer `<slug>-compare` clicks after this date; compare conversion, not raw clicks.
+- `creatine-gummies-lab-tested`: the `-shortanswer`, `-capsule` and `-hero` buttons moved together into the new "Buying one of the gummies that passed" section (`#buy-passing`) after the results table. The hero now holds the dataset download and DOI box (`#cite-top`).
+- `best-creatine-gummies-2026`: ranking now puts Force Factor first (published tie-break: price). Create buttons and sub-ids are unchanged.
+- Off-site links (bio, Shorts, email) should carry their own `q`, for example `yt-gummycop-bio`, `yt-short-YYYYMMDD`, `ig-bio`, `email-newyear-2027`. `gg-cartcheck-1221` was a single click by the site owner to check the cart on 2026-12-21, not a customer.

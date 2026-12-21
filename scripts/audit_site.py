@@ -56,6 +56,17 @@ if len(canonicals) != len(set(canonicals)): errors.append('duplicate canonical U
 ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
 sitemap=[e.text for e in ET.parse(ROOT/'sitemap.xml').findall('s:url/s:loc',ns)]
 if set(sitemap)!=set(canonicals)-noindex_urls: errors.append('sitemap/canonical mismatch (noindex pages excluded): '+str(set(sitemap)^(set(canonicals)-noindex_urls)))
+# Dates must agree: sitemap lastmod = newest JSON-LD dateModified = byline "Updated" date (audit 2026-12-21).
+from datetime import datetime
+lastmods={e.find('s:loc',ns).text:(e.find('s:lastmod',ns).text if e.find('s:lastmod',ns) is not None else None) for e in ET.parse(ROOT/'sitemap.xml').findall('s:url',ns)}
+for url,lm in lastmods.items():
+    route=url.replace('https://getgummygains.com','') or '/'
+    page=ROOT/('index.html' if route=='/' else route.strip('/')+'.html')
+    raw=page.read_text()
+    dm=re.findall(r'"dateModified"\s*:\s*"(\d{4}-\d\d-\d\d)',raw)
+    by=[datetime.strptime(d,'%B %d, %Y').date().isoformat() for d in re.findall(r'class="byline-top">By <a href="/about">Henry Nguyen</a> · Updated ([A-Z][a-z]+ \d{1,2}, \d{4})',raw)]
+    if dm and max(dm)!=lm: errors.append(f'{page.name}: sitemap lastmod {lm} != dateModified {max(dm)}')
+    if by and max(by)!=lm: errors.append(f'{page.name}: sitemap lastmod {lm} != byline Updated {max(by)}')
 image_markers = {}
 for f in (ROOT/'assets/product').glob('*'):
     if f.is_file():
