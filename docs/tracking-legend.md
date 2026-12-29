@@ -139,6 +139,7 @@ Links on those pages that had no `q` before (checkout buttons, and some source o
 | `creatine-gummies-fsa-hsa-eligible` | `creatine-gummies-fsa-hsa-eligible-inline` |  | `creatine-gummies-fsa-hsa-eligible-cta-1` |
 | `creatine-gummies-fsa-hsa-eligible` | `creatine-gummies-fsa-hsa-eligible-source` |  |  |
 | `creatine-gummies-lab-tested` | `creatine-gummies-lab-tested-source` |  |  |
+| `creatine-gummies-lab-tested` | `creatine-gummies-lab-tested-compare` |  |  |
 | `creatine-gummies-lab-tested` | `creatine-gummies-lab-tested-inline` | `X6x5Vzeg` | `creatine-gummies-lab-tested-cta-1` |
 | `creatine-gummies-lab-tested` | `creatine-gummies-lab-tested-sticky` |  | `creatine-gummies-lab-tested-cta-2` |
 | `creatine-gummies-recall-and-safety-check` | `creatine-gummies-recall-and-safety-check-sticky` |  | `creatine-gummies-recall-and-safety-check-cta-1` |
@@ -196,6 +197,7 @@ Links on those pages that had no `q` before (checkout buttons, and some source o
 
 | Page | New `q` | Previous `q` | Previous `data-link-id` |
 | --- | --- | --- | --- |
+| `is-create-legit` | `is-create-legit-hero` |  |  |
 | `is-create-legit` | `is-create-legit-source` |  |  |
 | `is-create-legit` | `is-create-legit-inline` |  |  |
 | `is-create-legit` | `is-create-legit-sticky` |  |  |

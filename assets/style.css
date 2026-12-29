@@ -342,3 +342,16 @@ transition:border-color .15s,background .15s,color .15s}
 .hero .aff-note a,.hero .btn-note a{color:#9FD3FF;text-decoration:underline}
 .hero .call .mut,.hero .call .btn-note,.hero .call .aff-note{color:var(--muted)}
 .hero .call .aff-note a,.hero .call .btn-note a{color:#1D4ED8}
+
+/* 2026-12-29: offer box + homepage product image; readable links on the dark hero */
+.offer{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-lg);padding:18px;margin:0 0 16px;max-width:560px}
+.hero .offer .mut,.hero .offer .aff-note,.hero .offer .btn-note,.offer .btn-note{color:var(--muted)}
+.offer-h{font-weight:800;line-height:1.3;margin:0 0 10px}
+.offer-rows{list-style:none;padding:0;margin:0 0 14px;display:grid;gap:10px}
+.offer-rows li{margin:0;padding-top:10px;border-top:1px solid var(--line);line-height:1.35}
+.offer-rows s{color:var(--muted);font-size:15px}.offer-rows b{font-size:27px;letter-spacing:-.02em;margin-left:4px}
+.offer-rows span{display:block;font-size:14px;color:var(--ink-2);margin-top:2px}
+.hero-pack{margin:0;align-self:start}.hero-pack img{display:block;width:100%;height:auto}.hero-pack figcaption{color:#C4CCDE;font-size:13px;line-height:1.4;margin-top:4px;text-align:center}
+.hero .lede a,.hero p.xs>a,.hero .hero-alt a,.hero figcaption a{color:#9FD3FF;text-decoration:underline}
+.hero .call p.xs>a,.hero .offer p>a:not(.btn){color:#1D4ED8;text-decoration:underline}
+@media(max-width:899px){.hero-grid .hero-pack{order:-1;max-width:250px;margin:-14px auto -10px}}
