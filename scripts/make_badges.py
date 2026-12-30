@@ -6,7 +6,7 @@ Reads data/creatine-gummy-lab-results.csv and writes:
   lab-test-badges.html              page with each badge, its rows, and copy-paste embed code
 
 Every badge states the lab, the round year and a pass count, so a brand with mixed results
-(e.g. Create: 2 of 3 rounds) is shown as mixed. Re-run after the CSV changes:
+(e.g. Create: 1 of 3 rounds) is shown as mixed. Re-run after the CSV changes:
   python3 scripts/make_badges.py
 """
 import csv, html, re
@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://getgummygains.com"
 TRACKER = SITE + "/creatine-gummies-lab-tested#tracker"
-CHECKED = "November 23, 2026"
+CHECKED = "December 30, 2026"
 
 rows = [r for r in csv.DictReader(open(ROOT / "data/creatine-gummy-lab-results.csv", encoding="utf-8"))
         if r["brand"] != "Various"]

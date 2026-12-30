@@ -168,7 +168,7 @@
       "nsf_certified_for_sport_gummy_listings": "15",
       "nsf_checked_on": "2026-09-15",
       "source_url": "https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings",
-      "notes": "Large creatinine levels detected (37.8 mg per gummy); passed two later rounds; per-gummy figures from NOW's table via WholeFoods Magazine"
+      "notes": "Large creatinine levels detected (37.8 mg per gummy); later results: 4.59 g vs 4.5 g (Round 2, pass) and 3.25 g vs 4.5 g (Round 3, fail); per-gummy figures from NOW's table via WholeFoods Magazine"
     },
     {
       "product": "Greabby creatine gummies",
@@ -313,12 +313,12 @@
       "test_date": "2025-07",
       "label_claim": "5 g",
       "measured": "5.55 g",
-      "creatinine_flagged": "unknown",
+      "creatinine_flagged": "yes",
       "result": "Pass",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
-      "source_url": "https://www.nutraceuticalsworld.com/exclusives/creatine-gummies-boom-market-growth-meets-stability-quality-challenges/",
-      "notes": "Slight overage"
+      "source_url": "https://www.youtube.com/watch?v=7gLVOGJpSpE",
+      "notes": "111% of label; strawberry banana. Creatine monohydrate per serving, read from the certificates and chart shown in the source video"
     },
     {
       "product": "Myvitamins creatine gummies",
@@ -326,14 +326,14 @@
       "round": "Round 3",
       "lab": "James Smith / Eurofins",
       "test_date": "2025-07",
-      "label_claim": "",
-      "measured": "within range of claim",
-      "creatinine_flagged": "unknown",
+      "label_claim": "3 g",
+      "measured": "2.95 g",
+      "creatinine_flagged": "yes",
       "result": "Pass",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
-      "source_url": "https://www.nutraceuticalsworld.com/exclusives/creatine-gummies-boom-market-growth-meets-stability-quality-challenges/",
-      "notes": "Per-product grams not published"
+      "source_url": "https://www.youtube.com/watch?v=7gLVOGJpSpE",
+      "notes": "98% of label; lemon; UK product. Creatine monohydrate per serving, read from the certificates and chart shown in the source video"
     },
     {
       "product": "Known Nutrition creatine gummies",
@@ -341,14 +341,14 @@
       "round": "Round 3",
       "lab": "James Smith / Eurofins",
       "test_date": "2025-07",
-      "label_claim": "",
-      "measured": "within range of claim",
-      "creatinine_flagged": "unknown",
+      "label_claim": "3.4 g",
+      "measured": "3.23 g",
+      "creatinine_flagged": "yes",
       "result": "Pass",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
-      "source_url": "https://www.nutraceuticalsworld.com/exclusives/creatine-gummies-boom-market-growth-meets-stability-quality-challenges/",
-      "notes": "Per-product grams not published"
+      "source_url": "https://www.youtube.com/watch?v=7gLVOGJpSpE",
+      "notes": "95% of the 3.4 g on the retail listing shown in the video (the summary chart uses 3 g); peach. Creatine monohydrate per serving, read from the certificates and chart shown in the source video"
     },
     {
       "product": "Create creatine gummies",
@@ -357,13 +357,13 @@
       "lab": "James Smith / Eurofins",
       "test_date": "2025-07",
       "label_claim": "4.5 g",
-      "measured": "within range of claim",
-      "creatinine_flagged": "unknown",
-      "result": "Pass",
+      "measured": "3.25 g",
+      "creatinine_flagged": "yes",
+      "result": "Fail",
       "nsf_certified_for_sport_gummy_listings": "15",
       "nsf_checked_on": "2026-09-15",
-      "source_url": "https://www.nutraceuticalsworld.com/exclusives/creatine-gummies-boom-market-growth-meets-stability-quality-challenges/",
-      "notes": "Second consecutive pass; Label claim read from retail tub 2026-09-15"
+      "source_url": "https://www.youtube.com/watch?v=7gLVOGJpSpE",
+      "notes": "72% of label; blue raspberry; Eurofins certificate dated April 2025. Corrected 2026-12-30: previously listed as a pass. Creatine monohydrate per serving, read from the certificates and chart shown in the source video"
     },
     {
       "product": "Ovrload creatine gummies",
@@ -371,14 +371,14 @@
       "round": "Round 3",
       "lab": "James Smith / Eurofins",
       "test_date": "2025-07",
-      "label_claim": "",
-      "measured": "borderline undetectable",
+      "label_claim": "4.5 g",
+      "measured": "<0.0919 g",
       "creatinine_flagged": "unknown",
       "result": "Fail",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
-      "source_url": "https://www.nutraceuticalsworld.com/exclusives/creatine-gummies-boom-market-growth-meets-stability-quality-challenges/",
-      "notes": ""
+      "source_url": "https://www.youtube.com/watch?v=7gLVOGJpSpE",
+      "notes": "Cherry cola. Creatine monohydrate per serving, read from the certificates and chart shown in the source video"
     },
     {
       "product": "Gains Nutrition creatine gummies",
@@ -386,14 +386,14 @@
       "round": "Round 3",
       "lab": "James Smith / Eurofins",
       "test_date": "2025-07",
-      "label_claim": "",
-      "measured": "borderline undetectable",
+      "label_claim": "3 g",
+      "measured": "<0.0473 g",
       "creatinine_flagged": "unknown",
       "result": "Fail",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
-      "source_url": "https://www.nutraceuticalsworld.com/exclusives/creatine-gummies-boom-market-growth-meets-stability-quality-challenges/",
-      "notes": ""
+      "source_url": "https://www.youtube.com/watch?v=7gLVOGJpSpE",
+      "notes": "Blue raspberry; label per the summary chart (4.5 g is also shown in the video). Creatine monohydrate per serving, read from the certificates and chart shown in the source video"
     },
     {
       "product": "Unique Physique creatine gummies",
@@ -401,14 +401,14 @@
       "round": "Round 3",
       "lab": "James Smith / Eurofins",
       "test_date": "2025-07",
-      "label_claim": "",
-      "measured": "borderline undetectable",
+      "label_claim": "5 g",
+      "measured": "<0.0932 g",
       "creatinine_flagged": "unknown",
       "result": "Fail",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
-      "source_url": "https://www.nutraceuticalsworld.com/exclusives/creatine-gummies-boom-market-growth-meets-stability-quality-challenges/",
-      "notes": ""
+      "source_url": "https://www.youtube.com/watch?v=7gLVOGJpSpE",
+      "notes": "Strawberry. Creatine monohydrate per serving, read from the certificates and chart shown in the source video"
     },
     {
       "product": "Supplmnt creatine gummies",
@@ -416,14 +416,14 @@
       "round": "Round 3",
       "lab": "James Smith / Eurofins",
       "test_date": "2025-07",
-      "label_claim": "",
-      "measured": "borderline undetectable",
+      "label_claim": "5 g",
+      "measured": "<0.125 g",
       "creatinine_flagged": "unknown",
       "result": "Fail",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
-      "source_url": "https://www.nutraceuticalsworld.com/exclusives/creatine-gummies-boom-market-growth-meets-stability-quality-challenges/",
-      "notes": ""
+      "source_url": "https://www.youtube.com/watch?v=7gLVOGJpSpE",
+      "notes": "Blueberry. Creatine monohydrate per serving, read from the certificates and chart shown in the source video"
     },
     {
       "product": "Push creatine gummies",
@@ -432,13 +432,13 @@
       "lab": "James Smith / Eurofins",
       "test_date": "2025-07",
       "label_claim": "5 g",
-      "measured": "about 0.1 g",
+      "measured": "<0.102 g (strawberry), <0.112 g (apple)",
       "creatinine_flagged": "unknown",
       "result": "Fail",
       "nsf_certified_for_sport_gummy_listings": "0",
       "nsf_checked_on": "2026-09-15",
-      "source_url": "https://www.nutraceuticalsworld.com/exclusives/creatine-gummies-boom-market-growth-meets-stability-quality-challenges/",
-      "notes": ""
+      "source_url": "https://www.youtube.com/watch?v=7gLVOGJpSpE",
+      "notes": "Two flavors tested, counted once; label per the summary chart (4.5 g is also shown in the video). Creatine monohydrate per serving, read from the certificates and chart shown in the source video"
     }
   ],
   "primary_label_checks": [
@@ -468,8 +468,12 @@
       "photo": "https://getgummygains.com/assets/product/create-watermelon-supplement-facts.jpg"
     }
   ],
-  "row_note": "28 rows: 27 gummy product tests (15 Fail, 12 Pass) plus one Round 2 row summarizing the five powders tested alongside (Pass).",
+  "row_note": "28 rows: 27 gummy product tests (16 Fail, 11 Pass) plus one Round 2 row summarizing the five powders tested alongside (Pass). A result within 10% of label counts as a pass.",
   "corrections": [
+    {
+      "date": "2026-12-30",
+      "note": "Create, Round 3 (James Smith / Eurofins): changed from Pass to Fail. The Eurofins certificate shown in the source video reads 3.25 g per serving against a 4.5 g label (72%). The earlier entry relied on a trade article. Total changed from 15 of 27 to 16 of 27. Measured grams added for all Round 3 rows. Create is GummyGains' affiliate partner."
+    },
     {
       "date": "2026-12-10",
       "note": "Removed an unsourced Round 1 row ('Seventh failing brand'). NOW's results table lists 12 products, 6 below label. Total changed from 16 of 28 to 15 of 27. Added NOW's per-gummy figures.",
