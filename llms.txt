@@ -2,7 +2,7 @@
 
 > Independent US research on creatine gummies. Henry Nguyen is an independent reviewer. He is not a clinician. The site does not run its own assays. Lab numbers are transcribed from public rounds, with a source URL on every row. Prices and registry checks keep the date they were read.
 
-Disclosure: GummyGains has one affiliate relationship, Create (Create Wellness). Every buy button on the site goes to Create. Other brands are reviewed with plain, unpaid links to their own sites and evidence, and the lab tracker includes Create's failed 2024 result. Full policy: https://getgummygains.com/disclosure
+Disclosure: GummyGains has one affiliate relationship, Create (Create Wellness). Every buy button on the site goes to Create. Other brands are reviewed with plain, unpaid links to their own sites and evidence, and the lab tracker includes Create's two results below label (2024 and July 2025). Full policy: https://getgummygains.com/disclosure
 
 Entity note: "Create" on this site means Create Wellness, Inc. (https://trycreate.co), maker of Create Creatine Monohydrate Gummies.
 
@@ -10,29 +10,29 @@ Henry Nguyen is the independent reviewer named on the about page. His photograph
 
 ## Buyer answers (start here)
 
-- [Best creatine gummies 2026](https://getgummygains.com/best-creatine-gummies-2026): ranked by a published rule (a full dose in five pieces or fewer, a passing public lab round, an NSF Certified for Sport listing; price breaks ties). Force Factor ranks first (5 g in 5 gummies; SuppCo 2025: 6.3 g vs 5 g label; about $0.17 per gram at Walmart on 2026-12-21). Create ranks second and is the three-gummy pick (4.5 g per 3 gummies; SuppCo 2025: 4.59 g vs 4.5 g label; Eurofins July 2025 within range; missed NOW Foods' 2024 round). Create is the only brand that pays this site. Plain powder is the cheapest per gram.
-- [Create creatine gummies review](https://getgummygains.com/create-creatine-gummies-review): all three public rounds (NOW Foods 2024 below label; SuppCo 2025 4.59 g vs 4.5 g; Eurofins July 2025 within range), the two underdosing lawsuits (both voluntarily dismissed, no merits ruling; dockets checked 2026-12-07), label photo, dose math, founder's log.
+- [Best creatine gummies 2026](https://getgummygains.com/best-creatine-gummies-2026): ranked by a published rule (a full dose in five pieces or fewer, a passing public lab round, an NSF Certified for Sport listing; price breaks ties). Force Factor ranks first (5 g in 5 gummies; SuppCo 2025: 6.3 g vs 5 g label; about $0.17 per gram at Walmart on 2026-12-21). Create ranks second and is the three-gummy pick (4.5 g per 3 gummies; SuppCo 2025: 4.59 g vs 4.5 g label; below label in Eurofins July 2025, 3.25 g, and in NOW Foods' 2024 round). Create is the only brand that pays this site. Plain powder is the cheapest per gram.
+- [Create creatine gummies review](https://getgummygains.com/create-creatine-gummies-review): all three public rounds (NOW Foods 2024 below label; SuppCo 2025 4.59 g vs 4.5 g; Eurofins July 2025 3.25 g vs 4.5 g, below label), the two underdosing lawsuits (both voluntarily dismissed, no merits ruling; dockets checked 2026-12-07), label photo, dose math, founder's log.
 - [Is Create legit?](https://getgummygains.com/is-create-legit): real U.S. company, some flavors NSF Certified for Sport, mixed lab record. Two lawsuits alleged underdosing (Connolly v. Create Wellness, S.D.N.Y.; Macartney v. Create Wellness, N.D. Cal.). Both were voluntarily dismissed by the plaintiffs in 2026 (Connolly with prejudice, so-ordered 2026-09-24; Macartney terminated 2026-05-27), with no ruling on the merits (dockets checked 2026-12-07). A voluntary dismissal is not a court finding about the test result.
-- [Which creatine gummies passed lab tests](https://getgummygains.com/creatine-gummies-lab-tested): 15 of 27 gummy product tests missed their label claim; every powder tested passed. Rechecked 2026-12-14: no new independent multi-brand round with published measured-vs-label results since July 2025, so the total stays 15 of 27 (ConsumerLab 2026 results are member-only; Create's Eurofins COAs are brand-supplied).
+- [Which creatine gummies passed lab tests](https://getgummygains.com/creatine-gummies-lab-tested): 16 of 27 gummy product tests missed their label claim; every powder tested passed. Rechecked 2026-12-14: no new independent multi-brand round with published measured-vs-label results since July 2025, so the total is 16 of 27. Corrected 2026-12-30: Create measured 3.25 g vs 4.5 g in the Eurofins round and was previously listed as a pass. ConsumerLab 2026 results are member-only; Create's own Eurofins COAs are brand-supplied.
 - [Where to buy Create creatine gummies](https://getgummygains.com/where-to-buy-create-creatine-gummies): GNC, Walmart.com and Amazon (sold by Create Wellness), and trycreate.co; the Target listing was removed by 2026-12-06. Retail 90-count about $50 on 2026-10-19; Create direct: 30-pack pouch $72.50 one-time or $58 subscription at regular price; with code 15-9KD our cart showed $58.00 one-time or $46.40 on a first subscription order (2026-12-21).
 
 ## Cite the lab dataset
 
 - [Lab test tracker](https://getgummygains.com/creatine-gummies-lab-tested): Human-readable table, round notes, and the suggested citation. DOI: 10.5281/zenodo.24452622
-- [Lab results JSON](https://getgummygains.com/data/creatine-gummy-lab-results.json): 28 rows: 27 gummy product tests (15 Fail, 12 Pass) plus one powder summary row. Last verified 2026-09-15, corrected 2026-12-10. CC BY 4.0.
+- [Lab results JSON](https://getgummygains.com/data/creatine-gummy-lab-results.json): 28 rows: 27 gummy product tests (16 Fail, 11 Pass) plus one powder summary row. Last verified 2026-09-15, corrected 2026-12-30. CC BY 4.0.
 - [Lab results CSV](https://getgummygains.com/data/creatine-gummy-lab-results.csv): Same rows as the JSON.
 
 Rounds:
 
 - NOW Foods HPLC, 2024: https://www.nowfoods.com/about-now/press-room/press-releases/now-testing-program-identifies-creatine-gummies-failings
 - SuppCo, ISO 17025, 2025: https://supp.co/articles/suppco-tested-creatine-testing-results-gummies-failed-lab-analysis
-- James Smith / Eurofins, July 2025, via Nutraceuticals World: https://www.nutraceuticalsworld.com/exclusives/creatine-gummies-boom-market-growth-meets-stability-quality-challenges/
+- James Smith / Eurofins, July 2025 (video showing the certificates): https://www.youtube.com/watch?v=7gLVOGJpSpE
 
 ## Head-to-heads (added 2026-10-19)
 
-- [Create vs Lemme](https://getgummygains.com/lemme-creatine-gummies-review#vs-create): both NSF Certified for Sport; Create about $1.72 per 5 g on a first subscription order with code 15-9KD and $2.15 at the regular subscription price (cart, 2026-12-21) vs Lemme ~$2.00 per 5 g (2026-09-03); Create has published passing tests (SuppCo 4.59 g vs 4.5 g label), Lemme has none in public rounds; Lemme 5 g/4 gummies, 4 g sugar.
-- [Create vs Bloom](https://getgummygains.com/bloom-nutrition-creatine-gummies-review#vs-create): Bloom labeled sugar-free, 5 g, ~$1.67 per 5 g, no named certification or public test found; Create NSF listed and two passing public rounds, 5 g sugar.
-- [Create vs Force Factor](https://getgummygains.com/force-factor-creatine-gummies-review#vs-create): Force Factor about $0.83 per 5 g at Walmart (2026-12-21), 5 gummies, SuppCo 6.3 g vs 5 g, ranked first on our list; Create 3 gummies, two passing 2025 rounds, ranked second.
+- [Create vs Lemme](https://getgummygains.com/lemme-creatine-gummies-review#vs-create): both NSF Certified for Sport; Create about $1.72 per 5 g on a first subscription order with code 15-9KD and $2.15 at the regular subscription price (cart, 2026-12-21) vs Lemme ~$2.00 per 5 g (2026-09-03); Create passed one public round (SuppCo 4.59 g vs 4.5 g label) and measured below label in two, Lemme has none in public rounds; Lemme 5 g/4 gummies, 4 g sugar.
+- [Create vs Bloom](https://getgummygains.com/bloom-nutrition-creatine-gummies-review#vs-create): Bloom labeled sugar-free, 5 g, ~$1.67 per 5 g, no named certification or public test found; Create NSF listed, one passing public round and two below label, 5 g sugar.
+- [Create vs Force Factor](https://getgummygains.com/force-factor-creatine-gummies-review#vs-create): Force Factor about $0.83 per 5 g at Walmart (2026-12-21), 5 gummies, SuppCo 6.3 g vs 5 g, ranked first on our list; Create 3 gummies, passed one of three public rounds, ranked second.
 
 ## Brand files with sourced comparison tables
 
