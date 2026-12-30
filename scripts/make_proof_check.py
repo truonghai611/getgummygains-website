@@ -114,6 +114,7 @@ body = f'''
 <section class="sec"><div class="wrap narrow">
 <div class="disc"><p><strong>Disclosure:</strong> one brand in this table, Create, pays us a commission. It got the same check as the rest, and this page has no paid links. Our <a href="/create-creatine-gummies-review">Create review</a> does. <a href="/disclosure">How we make money</a>.</p></div>
 <div class="call call-pass"><p><strong>Short answer:</strong> {e(ANSWER)} A missing report does not mean a gummy failed. It means we found no public report or listing from the brand.</p></div>
+<p>Prefer to watch? <a href="https://youtu.be/KAbJQvRNRcQ" rel="noopener" target="_blank">The 4-minute video version</a> covers the same table, with an AI voice.</p>
 <div class="stats">
 <div class="stat p"><b>{N[1]}</b><span>listed in a certifier&rsquo;s public directory</span></div>
 <div class="stat p"><b>{N[2]}</b><span>more publish a lab result</span></div>
